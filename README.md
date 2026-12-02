@@ -1,4 +1,4 @@
-# Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
+# Ex. No.2  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
 ## DATE: 02-12-26
 
@@ -31,8 +31,8 @@
 <img width="1160" height="761" alt="Screenshot 2026-12-02 153814" src="https://github.com/user-attachments/assets/17c6f226-fecc-438a-844c-2ab18883ba50" />
 
 
-### Name: Rohith Krishna K
-### Register Number: 26010888
+### Name:A.Mohamed yusuf fasim
+### Register Number: 26017684
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated in Virtual Labs.
